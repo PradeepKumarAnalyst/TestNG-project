@@ -19,9 +19,9 @@ public class RegisterPage extends Baseclass {
 	
 	@BeforeMethod
 	public void setup() {
-		
-		driver=browserLaunch("Chrome");
-		getUrl("https://demoqa.com", 5);
+		loadPropertyFile();
+		driver=browserLaunch(property.getProperty("browser"));
+		getUrl(property.getProperty("url"), 5);
 		driver.manage().window().maximize();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		

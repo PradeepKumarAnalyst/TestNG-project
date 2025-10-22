@@ -2,26 +2,51 @@
 <testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-21T16:34:25 IST" name="Default suite" finished-at="2025-10-21T16:34:41 IST" duration-ms="15791">
+  <suite started-at="2025-10-22T22:48:27 IST" name="Default suite" finished-at="2025-10-22T22:49:12 IST" duration-ms="44593">
     <groups>
     </groups>
-    <test started-at="2025-10-21T16:34:25 IST" name="Default test" finished-at="2025-10-21T16:34:41 IST" duration-ms="15791">
+    <test started-at="2025-10-22T22:48:27 IST" name="Default test" finished-at="2025-10-22T22:49:12 IST" duration-ms="44593">
       <class name="com.demoQA.qa.testcases.RegisterPage">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.demoQA.qa.testcases.RegisterPage@58cbafc2]" started-at="2025-10-21T16:34:25 IST" name="setup" finished-at="2025-10-21T16:34:32 IST" duration-ms="6860" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.demoQA.qa.testcases.RegisterPage@202b0582]" started-at="2025-10-22T22:48:28 IST" name="setup" finished-at="2025-10-22T22:49:02 IST" duration-ms="34329" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifySuccessfulRegistrationByFillingAllFields()[pri:1, instance:com.demoQA.qa.testcases.RegisterPage@58cbafc2]" started-at="2025-10-21T16:34:32 IST" name="verifySuccessfulRegistrationByFillingAllFields" finished-at="2025-10-21T16:34:41 IST" duration-ms="8794" status="FAIL">
-          <exception class="java.lang.AssertionError">
+        <test-method signature="verifySuccessfulRegistrationByFillingAllFields()[pri:1, instance:com.demoQA.qa.testcases.RegisterPage@202b0582]" started-at="2025-10-22T22:49:02 IST" name="verifySuccessfulRegistrationByFillingAllFields" finished-at="2025-10-22T22:49:12 IST" duration-ms="9810" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
             <message>
-              <![CDATA[Registration is not successful expected [true] but found [false]]]>
+              <![CDATA[element click intercepted: Element <button id="register" type="button" class="btn btn-primary">...</button> is not clickable at point (924, 596). Other element would receive the click: <iframe frameborder="0" src="https://6c4d62fbc7de80f8dd377d298af00d1f.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html" id="google_ads_iframe_/21849154601,22343295815/Ad.Plus-Anchor_0" title="3rd party ad content" name="" scrolling="no" marginwidth="0" marginheight="0" width="728" height="90" data-is-safeframe="true" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" allow="private-state-token-redemption;attribution-reporting" aria-label="Advertisement" tabindex="0" data-google-container-id="1" style="border: 0px; vertical-align: bottom;" data-load-complete="true"></iframe>
+  (Session info: chrome=141.0.7390.108)
+Build info: version: '4.37.0', revision: '3c1da1e342'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.4'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7f100f9877baea1ab05024a1bf2511a3, clickElement {id=f.035A87C706A0F38503EF2D2077717396.d.0F8591085946608A9F8BD8989EE18487.e.84}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.108, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\prade\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59100}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59100/devtoo..., se:cdpVersion: 141.0.7390.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7f100f9877baea1ab05024a1bf2511a3)] -> id: register]
+Session ID: 7f100f9877baea1ab05024a1bf2511a3]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: Registration is not successful expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1590)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at com.demoQA.qa.testcases.RegisterPage.verifySuccessfulRegistrationByFillingAllFields(RegisterPage.java:75)
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button id="register" type="button" class="btn btn-primary">...</button> is not clickable at point (924, 596). Other element would receive the click: <iframe frameborder="0" src="https://6c4d62fbc7de80f8dd377d298af00d1f.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html" id="google_ads_iframe_/21849154601,22343295815/Ad.Plus-Anchor_0" title="3rd party ad content" name="" scrolling="no" marginwidth="0" marginheight="0" width="728" height="90" data-is-safeframe="true" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" allow="private-state-token-redemption;attribution-reporting" aria-label="Advertisement" tabindex="0" data-google-container-id="1" style="border: 0px; vertical-align: bottom;" data-load-complete="true"></iframe>
+  (Session info: chrome=141.0.7390.108)
+Build info: version: '4.37.0', revision: '3c1da1e342'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.4'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7f100f9877baea1ab05024a1bf2511a3, clickElement {id=f.035A87C706A0F38503EF2D2077717396.d.0F8591085946608A9F8BD8989EE18487.e.84}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.108, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\prade\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59100}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59100/devtoo..., se:cdpVersion: 141.0.7390.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7f100f9877baea1ab05024a1bf2511a3)] -> id: register]
+Session ID: 7f100f9877baea1ab05024a1bf2511a3
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at com.demoQA.qa.testcases.RegisterPage.verifySuccessfulRegistrationByFillingAllFields(RegisterPage.java:65)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -50,11 +75,11 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifySuccessfulRegistrationByFillingAllFields -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:com.demoQA.qa.testcases.RegisterPage@58cbafc2]" started-at="2025-10-21T16:34:41 IST" name="teardown" finished-at="2025-10-21T16:34:41 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.demoQA.qa.testcases.RegisterPage@202b0582]" started-at="2025-10-22T22:49:12 IST" name="teardown" finished-at="2025-10-22T22:49:12 IST" duration-ms="383" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->

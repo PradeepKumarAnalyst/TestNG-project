@@ -3,8 +3,10 @@ package com.demoQA.base;
 import org.openqa.selenium.*;
 
 import java.io.File;
+import java.io.FileInputStream;
 import java.io.IOException;
 import java.time.Duration;
+import java.util.Properties;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -16,6 +18,23 @@ public class Baseclass {
 
 	static WebDriver driver;
 	Point point;
+	public Properties property;
+	
+	
+	
+	public void loadPropertyFile() {
+		
+		property = new Properties();
+		File file = new File("C:\\Users\\prade\\eclipse-workspace\\playwright\\demoQA\\src\\main\\java\\com\\demoQA\\config\\config.properties");
+		try{
+		FileInputStream fis= new FileInputStream(file);
+		property.load(fis);
+		}
+		catch(Throwable e){
+			
+		}
+		
+	}
 
 	//to load URL
 	public static void getUrl(String url,int seconds) {
